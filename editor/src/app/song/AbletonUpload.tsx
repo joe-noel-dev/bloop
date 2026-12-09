@@ -1,7 +1,7 @@
 import {Upload} from '@mui/icons-material';
 import {Button} from '@mui/joy';
 import {useRef} from 'react';
-import pako from 'pako';
+import {inflate} from 'pako';
 import {ID} from '../../api/helpers';
 import {Dispatcher, useDispatcher} from '../../dispatcher/dispatcher';
 import {
@@ -86,7 +86,7 @@ const unzip = async (project: File): Promise<string> => {
 
     reader.onload = () => {
       const compressed = new Uint8Array(reader.result as ArrayBuffer);
-      const decompressed = pako.inflate(compressed, {to: 'string'});
+      const decompressed = inflate(compressed, {toText: true});
       resolve(decompressed);
     };
 
