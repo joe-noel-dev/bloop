@@ -54,7 +54,7 @@
     "@vitejs/plugin-react": "^6.3.0",
     "@vitest/ui": "^5.1.2",
     "esbuild": "^0.28.2",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.3.0",
     "rollup": "^4.62.5",
     "typescript": "^7.0.2",
     "vite": "^8.2.2",
